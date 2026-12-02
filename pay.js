@@ -5,6 +5,8 @@
   const priceEl = $("pay-price"), form = $("pay-form"), noCode = $("pay-nocode");
   const errorEl = $("pay-error"), submit = $("pay-submit");
   const code = (new URLSearchParams(location.search).get("code") || "").toUpperCase();
+  const rawProduct = new URLSearchParams(location.search).get("product") || "";
+  const product = /^[a-z0-9-]{1,64}$/.test(rawProduct) ? rawProduct : "";
   const CODE_RE = /^[A-HJ-KM-NP-Z2-9]{8}$/;
 
   const ERRORS = {
@@ -16,11 +18,13 @@
   };
   const showError = (text) => { errorEl.textContent = text; errorEl.hidden = !text; };
 
-  fetch(API + "/v1/pay/price", { method: "GET" })
+  fetch(API + "/v1/pay/price" + (product ? "?product=" + encodeURIComponent(product) : ""), { method: "GET" })
     .then((r) => r.ok ? r.json() : Promise.reject(r))
     .then((d) => {
-      const rub = new Intl.NumberFormat("ru-RU").format(d.amount_rub);
-      priceEl.textContent = rub + " ₽ за " + d.period_days + " дней";
+      // Для продукта сервер отдаёт список тарифов, для Барабашки по умолчанию один объект.
+      const item = Array.isArray(d) ? d[0] : { kopecks: d.amount_rub * 100, days: d.period_days };
+      const rub = new Intl.NumberFormat("ru-RU").format(item.kopecks / 100);
+      priceEl.textContent = rub + " ₽ за " + item.days + " дней";
     })
     .catch(() => { priceEl.textContent = "будет показана перед оплатой"; });
 
