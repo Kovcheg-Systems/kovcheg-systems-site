@@ -393,3 +393,4 @@ a.download-card:hover { border-color: var(--emerald); transform: translateY(-3px
 .footer-links a:hover, .footer-contact a:hover { color: var(--emerald-bright); }
 .footer-contact { font-size: .9rem; color: var(--muted-dark); margin: 10px 0 0; }
 @media (max-width: 560px) { .pay-facts div { grid-template-columns: 1fr; gap: 2px; } }
+.project-image.project-emblem img.emblem-photo { mix-blend-mode: screen; }
