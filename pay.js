@@ -7,6 +7,10 @@
   const code = (new URLSearchParams(location.search).get("code") || "").toUpperCase();
   const rawProduct = new URLSearchParams(location.search).get("product") || "";
   const product = /^[a-z0-9-]{1,64}$/.test(rawProduct) ? rawProduct : "";
+  if (product === "axel-reels") {
+    const lead = document.querySelector(".pay-lead");
+    if (lead) lead.textContent = "Платная подписка Axel-Reels: подписка на программное обеспечение (цифровая услуга).";
+  }
   const CODE_RE = /^[A-HJ-KM-NP-Z2-9]{8}$/;
 
   const ERRORS = {

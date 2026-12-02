@@ -394,3 +394,6 @@ a.download-card:hover { border-color: var(--emerald); transform: translateY(-3px
 .footer-contact { font-size: .9rem; color: var(--muted-dark); margin: 10px 0 0; }
 @media (max-width: 560px) { .pay-facts div { grid-template-columns: 1fr; gap: 2px; } }
 .project-image.project-emblem img.emblem-photo { mix-blend-mode: screen; }
+.footer-pay { display: inline-flex; align-items: center; gap: 14px; }
+.footer-pay img, .pay-logo-row img { display: block; width: auto; }
+.pay-logo-row { display: flex; align-items: center; flex-wrap: wrap; gap: 16px; margin: 14px 0 0; }
