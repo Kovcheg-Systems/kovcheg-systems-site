@@ -1,8 +1,8 @@
 {
   "versionName": "1.0.0",
   "apkUrl": "https://github.com/stove1man-wq/kovcheg-systems-site/releases/download/barabashka-1.0.0/Barabashka-1.0.0.apk",
-  "sha256": "64971c6276188039dcca5cd024a666eaae5d3e665a4ca6df8cede56dc619240a",
-  "sizeBytes": 63318038,
+  "sha256": "c71e75d8b021bb0e46bd5a09a0433900b1373aa88b6a2c8f8e567c1992a2c768",
+  "sizeBytes": 63318030,
   "minVersionName": "",
   "notes": "Первая версия с постоянной подписью. Если ставите поверх тестовой сборки, сначала удалите её: Android не обновит приложение, подписанное другим ключом."
 }
