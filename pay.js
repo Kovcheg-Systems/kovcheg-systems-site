@@ -10,6 +10,8 @@
   if (product === "axel-reels") {
     const lead = document.querySelector(".pay-lead");
     if (lead) lead.textContent = "Платная подписка Axel-Reels: подписка на программное обеспечение (цифровая услуга).";
+    const offer = document.querySelector('#pay-agree + span a[href="doc-offer.html"]');
+    if (offer) offer.setAttribute("href", "doc-offer-axel.html");
   }
   const CODE_RE = /^[A-HJ-KM-NP-Z2-9]{8}$/;
 
