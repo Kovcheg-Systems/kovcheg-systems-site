@@ -408,3 +408,5 @@ a.download-card:hover { border-color: var(--emerald); transform: translateY(-3px
 .research-paths a > span { color: #8b765f; font-size: 10px; letter-spacing: .1em; padding-top: 4px; }
 
 @media (max-width: 480px) { .sub-hero .section-heading h2 { font-size: 33px; overflow-wrap: break-word; } }
+
+.card-products { margin: 14px 0 0; font-size: 13px; letter-spacing: .04em; color: rgba(180,216,189,.85); }
