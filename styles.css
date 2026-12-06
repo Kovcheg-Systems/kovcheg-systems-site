@@ -428,3 +428,5 @@ a.download-card:hover { border-color: var(--emerald); transform: translateY(-3px
 .research-list small { color: rgba(238,233,221,.6); }
 .research-paths i { color: #8fb99a; }
 .research-paths a > span { color: #d0966a; }
+
+.research { background: linear-gradient(90deg, rgba(14,18,15,.6) 0%, rgba(14,18,15,.34) 50%, rgba(14,18,15,.68) 100%), linear-gradient(180deg, rgba(14,18,15,.4), rgba(14,18,15,.05) 40%, rgba(14,18,15,.5)), url("assets/images/banners/forward.jpg") center / cover no-repeat, #121714; }
