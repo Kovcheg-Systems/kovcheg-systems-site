@@ -415,3 +415,18 @@ a.download-card:hover { border-color: var(--emerald); transform: translateY(-3px
 .page-banner { width: min(100% - var(--gutter) * 2, var(--content)); margin: 112px auto 0; aspect-ratio: 21 / 8; max-height: 380px; border: 1px solid rgba(238,233,221,.12); border-radius: 18px; background-size: cover; background-position: right center; background-repeat: no-repeat; }
 .page-banner + .sub-hero { padding-top: 44px; }
 @media (max-width: 760px) { .page-banner { margin-top: 84px; aspect-ratio: 16 / 9; border-radius: 14px; } }
+
+/* --- 03 Взгляд вперёд: тёмная тема --- */
+.research { background: radial-gradient(ellipse at 85% 20%, rgba(76,201,138,.10), transparent 55%), radial-gradient(ellipse at 10% 90%, rgba(208,138,90,.08), transparent 50%), #121714; color: var(--ivory, #eee9dd); border-top: 1px solid rgba(238,233,221,.08); }
+.research .section-kicker { color: #8fb99a; }
+.research-heading h2 { color: #eee9dd; }
+.research-heading h2 span { color: #8fb99a; }
+.research-lead { color: rgba(238,233,221,.72); }
+.research-list li { border-top-color: rgba(238,233,221,.16); }
+.research-list li > span, .research-paths em { color: #d0966a; }
+.research-list strong { color: #eee9dd; }
+.research-list small { color: rgba(238,233,221,.6); }
+.research-paths i { color: #8fb99a; }
+.research-paths a > span { color: #d0966a; }
+
+.research { background: linear-gradient(90deg, rgba(14,18,15,.6) 0%, rgba(14,18,15,.34) 50%, rgba(14,18,15,.68) 100%), linear-gradient(180deg, rgba(14,18,15,.4), rgba(14,18,15,.05) 40%, rgba(14,18,15,.5)), url("assets/images/banners/forward.jpg") center / cover no-repeat, #121714; }
