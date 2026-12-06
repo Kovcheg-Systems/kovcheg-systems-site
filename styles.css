@@ -410,3 +410,8 @@ a.download-card:hover { border-color: var(--emerald); transform: translateY(-3px
 @media (max-width: 480px) { .sub-hero .section-heading h2 { font-size: 33px; overflow-wrap: break-word; } }
 
 .card-products { margin: 14px 0 0; font-size: 13px; letter-spacing: .04em; color: rgba(180,216,189,.85); }
+
+/* --- Баннер подстраницы --- */
+.page-banner { width: min(100% - var(--gutter) * 2, var(--content)); margin: 112px auto 0; aspect-ratio: 21 / 8; max-height: 380px; border: 1px solid rgba(238,233,221,.12); border-radius: 18px; background-size: cover; background-position: right center; background-repeat: no-repeat; }
+.page-banner + .sub-hero { padding-top: 44px; }
+@media (max-width: 760px) { .page-banner { margin-top: 84px; aspect-ratio: 16 / 9; border-radius: 14px; } }
