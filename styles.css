@@ -246,7 +246,7 @@ a.download-card:hover { border-color: var(--emerald); transform: translateY(-3px
 @media (max-width: 900px) { .download-grid { grid-template-columns: 1fr; } .downloads { padding-block: 80px; } }
 
 /* Contact and footer */
-.contact-section { position: relative; overflow: hidden; padding-block: 125px; background: #1c2720; border-top: 1px solid var(--line); }
+.contact-section { position: relative; overflow: hidden; padding-block: 125px; background: linear-gradient(180deg, rgba(28,39,32,.62), rgba(16,19,17,.48)), url("assets/images/banners/footer-bg.jpg") center / cover no-repeat, #1c2720; border-top: 1px solid var(--line); }
 .contact-inner { position: relative; z-index: 2; }
 .contact-inner h2 { font-size: clamp(54px, 8vw, 104px); margin-bottom: 24px; }
 .contact-inner > p { color: var(--muted); max-width: 520px; margin-bottom: 30px; }
