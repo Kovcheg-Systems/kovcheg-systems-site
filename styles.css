@@ -431,3 +431,13 @@ a.download-card:hover { border-color: var(--emerald); transform: translateY(-3px
 
 .research { background: linear-gradient(90deg, rgba(14,18,15,.6) 0%, rgba(14,18,15,.34) 50%, rgba(14,18,15,.68) 100%), linear-gradient(180deg, rgba(14,18,15,.4), rgba(14,18,15,.05) 40%, rgba(14,18,15,.5)), url("assets/images/banners/forward.jpg") center / cover no-repeat, #121714; }
 .sub-hero > .section-kicker { margin: 56px 0 18px; }
+
+/* --- Мессенджеры --- */
+.contact-messengers { display: flex; flex-wrap: wrap; gap: 14px; margin: 18px 0 8px; }
+.button-ghost { gap: 12px; color: var(--ivory); background: transparent; border: 1px solid rgba(238,233,221,.35); }
+.button-ghost:hover { border-color: var(--emerald-bright); color: var(--emerald-bright); transform: translateY(-2px); }
+.button-ghost svg { flex: none; }
+.footer-social { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
+.footer-social-label { color: var(--muted-dark); font-size: .9rem; }
+.footer-contact .footer-social a { display: inline-flex; color: var(--muted); }
+.footer-contact .footer-social a:hover { color: var(--emerald-bright); }
