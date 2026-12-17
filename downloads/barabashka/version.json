@@ -1,8 +1,8 @@
 {
-  "versionName": "1.0.2",
-  "apkUrl": "https://kovcheg-systems.ru/downloads/barabashka/barabashka-1.0.2.apk",
-  "sha256": "fb2fd59c01ac2a43234635195e12a1427e0cdf1184348294fa11ffec6b537cdb",
-  "sizeBytes": 63330858,
+  "versionName": "1.0.3",
+  "apkUrl": "https://kovcheg-systems.ru/downloads/barabashka/barabashka-1.0.3.apk",
+  "sha256": "45aed1a3c1cb96fd765547a7f4d79cd50695e8957f4393797c95b4df94ddfc74",
+  "sizeBytes": 63329222,
   "minVersionName": "",
-  "notes": "Напоминание сохранить код переноса подписки. Рекомендуем обновиться."
+  "notes": "Возврат подписки по почте при смене телефона или переустановке. Рекомендуем обновиться."
 }
